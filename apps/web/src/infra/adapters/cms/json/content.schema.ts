@@ -1,0 +1,4 @@
+import {z} from 'zod';
+const text=z.string().min(1), link=z.object({label:text,href:text});
+const schema=z.object({meta:z.object({title:text,description:text}),brand:z.object({name:text,subtitle:text,locality:text,postcode:text,address:text,city:text,phone:text,phoneLabel:text,whatsapp:z.url(),instagram:z.url(),maps:z.url()}),hero:z.object({title:text,eyebrow:text,photo:text,action:text}),intro:z.object({title:text,label:text,text:text}),row:z.object({photo:text,text:text}),grid:z.object({photo:text,text:text,note:text}),services:z.object({title:text,items:z.array(text),note:text}),video:z.object({choices:z.array(z.object({id:text,label:text})),title:text,description:text,id:text,url:z.url(),action:text,fallback:text,source:text}),contact:z.object({title:text,text:text,action:text,maps:text,note:text}),nav:z.array(link),ui:z.record(z.string(),text)});
+export function validateContent(input:unknown){return schema.parse(input);}

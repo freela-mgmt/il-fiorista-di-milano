@@ -1,0 +1,3 @@
+# Motion implementation plan
+
+Preserve both source GSAP Flip/ScrollTrigger scenes with center-center start,300% scroll distance, linear scrub and source row/grid geometry. Scope every timeline to its root and revert on unmount. Native scrolling replaces source Lenis interception as an accessibility exception; the animation remains tied to the same scroll distances. The background retains pointer image displacement with bounded render resolution and stops when hidden or reduced motion is selected. Mobile navigation retains700ms easing from the source, with keyboard focus and reduced-motion support.

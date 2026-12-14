@@ -1,0 +1,54 @@
+{
+  "source_css_url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital@1&display=swap",
+  "font_faces": [
+    {
+      "family": "Inter",
+      "style": "normal",
+      "weight": "400",
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf",
+      "file": "inter-400-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Inter",
+      "style": "normal",
+      "weight": "500",
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf",
+      "file": "inter-500-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Inter",
+      "style": "normal",
+      "weight": "600",
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf",
+      "file": "inter-600-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Inter",
+      "style": "normal",
+      "weight": "700",
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf",
+      "file": "inter-700-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Inter",
+      "style": "normal",
+      "weight": "800",
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyYMZg.ttf",
+      "file": "inter-800-normal.ttf",
+      "unicode_range": null
+    },
+    {
+      "family": "Playfair Display",
+      "style": "italic",
+      "weight": "400",
+      "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFRD-vYSZviVYUb_rj3ij__anPXDTnCjmHKM4nYO7KN_qiTbtY.ttf",
+      "file": "playfair-display-400-italic.ttf",
+      "unicode_range": null
+    }
+  ],
+  "license": "SIL Open Font License; exact license files saved per family"
+}

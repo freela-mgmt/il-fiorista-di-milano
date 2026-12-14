@@ -1,0 +1,26 @@
+{
+  "title": "Il Fiorista di Milano — independent preview",
+  "description": "Static Italian florist proposal with two reference-engineered scroll galleries.",
+  "sections": [
+    {
+      "title": "Identity and content",
+      "text": "Piazza Firenze6, Milano and business WhatsApp+393276725628 match individual Maps and public commercial posts. Prices, hours, delivery terms and owner authority remain unconfirmed."
+    },
+    {
+      "title": "Scope and architecture",
+      "text": "T0 Next.js web and documentation exports. CMS JSON passes through a domain port, Zod adapter, factory and ConfigManager. Animation SDKs stay in replaceable infra adapters. No backend or data collection."
+    },
+    {
+      "title": "Reference and visual direction",
+      "text": "Mother Paris supplies the homepage geometry, fixed navigation and two pinned gallery transformations. UI/UX Pro Max supplies Inter, Playfair Display italic and the green/pink palette. Every production photograph differs from the reference."
+    },
+    {
+      "title": "Media",
+      "text": "Licensed illustrative Pexels photographs accompany an official native Instagram video. Mixed-account personal content and recommendation images are excluded. Business media collection is partial; full-stream integrity is retained locally."
+    },
+    {
+      "title": "Review status",
+      "text": "Build, direct browser review and Lighthouse are required before publication. Optional test suites, lint, coverage and Storybook remain disabled."
+    }
+  ]
+}

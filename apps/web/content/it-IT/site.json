@@ -1,0 +1,110 @@
+{
+  "meta": {
+    "title": "Il Fiorista di Milano · Piazza Firenze",
+    "description": "Una proposta indipendente per la fioreria di Piazza Firenze 6 a Milano. Fiori, piante e contatto diretto via WhatsApp."
+  },
+  "brand": {
+    "name": "IL FIORISTA",
+    "subtitle": "DI MILANO",
+    "address": "Piazza Firenze 6",
+    "city": "20149 Milano, Italia",
+    "phone": "+393276725628",
+    "phoneLabel": "+39 327 6725628",
+    "whatsapp": "https://wa.me/393276725628",
+    "instagram": "https://www.instagram.com/mdmahdie.hasan.10/",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Il+Fiorista+di+Milano+Piazza+Firenze+6",
+    "locality": "Milano",
+    "postcode": "20149"
+  },
+  "hero": {
+    "title": "Il Fiorista di Milano",
+    "eyebrow": "Fiori e piante · Piazza Firenze",
+    "photo": "34808312",
+    "action": "PARLIAMONE SU WHATSAPP"
+  },
+  "intro": {
+    "title": "IN FIORERIA",
+    "label": "01",
+    "text": "Fiori, composizioni e piante nel cuore di Piazza Firenze. I contenuti pubblici della fioreria raccontano bouquet e piccoli angoli verdi: da qui puoi vedere un momento in negozio e scrivere direttamente per la tua richiesta."
+  },
+  "row": {
+    "photo": "9130691",
+    "text": "UN BOUQUET, UNA PIANTA, UN PENSIERO. PARTI DA UN’IDEA E CHIEDI ALLA FIORERIA QUALI FIORI SONO DISPONIBILI."
+  },
+  "grid": {
+    "photo": "4522917",
+    "text": "UN’IDEA PRENDE FORMA ANCHE DAL DIALOGO. SCRIVI PER CONOSCERE LE PROPOSTE DEL NEGOZIO, LE POSSIBILITÀ E I DETTAGLI DELLA TUA RICHIESTA.",
+    "note": "Le fotografie di questa proposta sono illustrative e non rappresentano un catalogo del negozio."
+  },
+  "services": {
+    "title": "DA DOVE COMINCIAMO?",
+    "items": [
+      "UN BOUQUET",
+      "UNA PIANTA",
+      "UNA COMPOSIZIONE",
+      "UNA RICHIESTA SPECIALE"
+    ],
+    "note": "Chiedi al negozio informazioni su disponibilità, prezzi e ritiro."
+  },
+  "video": {
+    "title": "UNO SGUARDO IN NEGOZIO",
+    "description": "Un contenuto pubblico della fioreria: fiori e piante in Piazza Firenze. Il video viene caricato da Instagram soltanto quando lo richiedi.",
+    "id": "DbqRhqRHJ2Q",
+    "url": "https://www.instagram.com/reel/DbqRhqRHJ2Q/",
+    "action": "CARICA IL VIDEO INSTAGRAM",
+    "fallback": "APRI IL VIDEO SU INSTAGRAM",
+    "source": "Fonte: mdmahdie.hasan.10 · 5 agosto 2026",
+    "choices": [
+      {
+        "id": "DbqRhqRHJ2Q",
+        "label": "FIORI E COMPOSIZIONI"
+      },
+      {
+        "id": "DbnxYfLNJXT",
+        "label": "PIANTE IN NEGOZIO"
+      }
+    ]
+  },
+  "contact": {
+    "title": "PARLIAMO DI FIORI.",
+    "text": "Una domanda, un’occasione o semplicemente un’idea. Contatta direttamente la fioreria.",
+    "action": "SCRIVI SU WHATSAPP",
+    "maps": "TROVACI IN PIAZZA FIRENZE",
+    "note": "Proposta indipendente di Bruno, non ancora sito ufficiale. Fotografie illustrative Pexels: Paloma Lima, Katrin Bolovtsova e Polina Tankilevitch. Video tramite il player ufficiale Instagram."
+  },
+  "nav": [
+    {
+      "label": "IN FIORERIA",
+      "href": "#fioreria"
+    },
+    {
+      "label": "FIORI",
+      "href": "#fiori"
+    },
+    {
+      "label": "PIANTE",
+      "href": "#piante"
+    },
+    {
+      "label": "IL VIDEO",
+      "href": "#video"
+    },
+    {
+      "label": "CONTATTI",
+      "href": "#contatti"
+    }
+  ],
+  "ui": {
+    "menu": "MENU",
+    "close": "CHIUDI",
+    "theme": "CAMBIA TEMA",
+    "skip": "Vai al contenuto",
+    "illustrative": "FOTOGRAFIA ILLUSTRATIVA",
+    "instagram": "INSTAGRAM",
+    "contact": "CONTATTO",
+    "preview": "PROPOSTA INDIPENDENTE",
+    "pause": "RIDUCI IL MOVIMENTO DELLO SFONDO",
+    "resume": "ATTIVA IL MOVIMENTO DELLO SFONDO",
+    "navigation": "Navigazione"
+  }
+}

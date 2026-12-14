@@ -1,0 +1,13 @@
+{
+  "id": "mother-paris",
+  "referenceCatalogId": "ref-484e7df21808",
+  "referenceUrl": "https://motherparis.com/",
+  "artReferenceSource": "catalog",
+  "blueprint": "research/reference-engineering/mother-paris-20261214/blueprint.json",
+  "concept": "Fixed business identity framing two scroll-linked floral expansions",
+  "composition_owner": "reference_blueprint",
+  "palette_owner": "ui-ux-pro-max",
+  "typography_owner": "ui-ux-pro-max",
+  "reason": "Direct florist reference with factual introductory copy, image-led presentation and contact CTA; native business videos added without inventing online sales or subscription offers.",
+  "usage_count_observed": 0
+}

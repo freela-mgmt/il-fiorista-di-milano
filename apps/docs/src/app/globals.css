@@ -1,0 +1,10 @@
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url('/il-fiorista-di-milano/docs/fonts/inter-400-normal.ttf');}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url('/il-fiorista-di-milano/docs/fonts/inter-500-normal.ttf');}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url('/il-fiorista-di-milano/docs/fonts/inter-600-normal.ttf');}
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url('/il-fiorista-di-milano/docs/fonts/inter-700-normal.ttf');}
+@font-face{font-family:'Inter';font-style:normal;font-weight:800;font-display:swap;src:url('/il-fiorista-di-milano/docs/fonts/inter-800-normal.ttf');}
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:400;font-display:swap;src:url('/il-fiorista-di-milano/docs/fonts/playfair-display-400-italic.ttf');}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base{body{@apply m-0 bg-paper font-body italic text-ink antialiased;}h1,h2,h3,p{@apply m-0;}button,a,summary{@apply cursor-pointer;}a:focus-visible,button:focus-visible{@apply outline outline-2 outline-offset-4 outline-ring;}::selection{@apply bg-primary text-on-primary;}}

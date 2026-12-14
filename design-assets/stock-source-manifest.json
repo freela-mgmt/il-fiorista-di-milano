@@ -1,0 +1,53 @@
+[
+  {
+    "id": "4522917",
+    "source_url": "https://www.pexels.com/photo/flower-bouquet-in-vase-4522917/",
+    "download_url": "https://images.pexels.com/photos/4522917/pexels-photo-4522917.jpeg?auto=compress&cs=tinysrgb&w=2400",
+    "author": "Polina Tankilevitch",
+    "license_url": "https://www.pexels.com/license/",
+    "rights_status": "licensed",
+    "usage": "Licensed illustrative photograph for the independent Il Fiorista di Milano proposal; not the actual shop or inventory.",
+    "file": "research/funky-flowers-pavia/assets/photos/stock/4522917.jpg",
+    "http_status": 200,
+    "bytes": 329087,
+    "sha256": "595082bf64d36bd5571ab22045c29345ebc5f4037344ec1d79aa4c5ffa86acb1",
+    "checked_at": "2026-12-14T16:55:51.190Z",
+    "method": "Pexels primary source page opened and author/free license inspected; ordinary public Playwright CDN request.",
+    "production_file": "media/4522917.webp",
+    "production_sha256": "f71b99620ce5828e5e3a2474dfd09ca73b1f8cfbb2922074a5cb805dd252a88d"
+  },
+  {
+    "id": "9130691",
+    "source_url": "https://www.pexels.com/photo/dried-flowers-in-ceramic-vase-9130691/",
+    "download_url": "https://images.pexels.com/photos/9130691/pexels-photo-9130691.jpeg?auto=compress&cs=tinysrgb&w=2400",
+    "author": "KATRIN BOLOVTSOVA",
+    "license_url": "https://www.pexels.com/license/",
+    "rights_status": "licensed",
+    "usage": "Licensed illustrative photograph for the independent Il Fiorista di Milano proposal; not the actual shop or inventory.",
+    "file": "research/funky-flowers-pavia/assets/photos/stock/9130691.jpg",
+    "http_status": 200,
+    "bytes": 308316,
+    "sha256": "e75ddc0ec1d838fa5fddfd8934861a77865cb36cc842f92d8f70fbf9a9bb57e5",
+    "checked_at": "2026-12-14T16:55:50.883Z",
+    "method": "Pexels primary source page opened and author/free license inspected; ordinary public Playwright CDN request.",
+    "production_file": "media/9130691.webp",
+    "production_sha256": "5be87a6fc678335ede8555f6692f1239f03c25cc3e7ebf41dd4af4482f16e79d"
+  },
+  {
+    "id": "34808312",
+    "source_url": "https://www.pexels.com/photo/vibrant-wedding-bouquet-with-colorful-flowers-34808312/",
+    "download_url": "https://images.pexels.com/photos/34808312/pexels-photo-34808312.jpeg?auto=compress&cs=tinysrgb&w=2400",
+    "author": "Paloma Lima",
+    "license_url": "https://www.pexels.com/license/",
+    "rights_status": "licensed",
+    "usage": "Licensed illustrative photograph for the independent Il Fiorista di Milano proposal; not the actual shop or inventory.",
+    "file": "research/funky-flowers-pavia/assets/photos/stock/34808312.jpg",
+    "http_status": 200,
+    "bytes": 1512462,
+    "sha256": "54332a5ac33444bd421d2fb4d225641a05ba371576541cbf3d6a778e4896791b",
+    "checked_at": "2026-12-14T16:55:52.390Z",
+    "method": "Pexels primary source page opened and author/free license inspected; ordinary public Playwright CDN request.",
+    "production_file": "media/34808312.webp",
+    "production_sha256": "be03b8cab78ebcdcaff05449065945a1c43a5e158026ae4a3145dee476e18726"
+  }
+]

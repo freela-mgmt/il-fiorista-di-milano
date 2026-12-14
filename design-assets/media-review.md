@@ -1,0 +1,3 @@
+# Media review
+
+All production photos differ from Mother Paris. Three licensed illustrative Pexels sources are recorded in stock-source-manifest.json. Responsive hero crops preserve centered framing. Captions disclose illustrative imagery. Both native business Reels actually play360×640 on desktop and mobile:14.514seconds for flowers/compositions,14.389seconds for plants. The first contains audio; the second has no audio stream. Mixed-account personal content, recommendation images and the AI-labelled business image are excluded. Instagram photo/video collection remains partial rather than falsely meeting10/5 targets.

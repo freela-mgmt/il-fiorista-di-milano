@@ -1,0 +1,18 @@
+{
+  "basePath": "/il-fiorista-di-milano",
+  "siteUrl": "https://freela-mgmt.github.io",
+  "infra": {
+    "config": {
+      "provider": "json"
+    },
+    "cms": {
+      "provider": "json",
+      "json": {
+        "locale": "it-IT"
+      }
+    },
+    "motion": {
+      "provider": "gsap"
+    }
+  }
+}

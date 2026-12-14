@@ -1,0 +1,24 @@
+[
+  {
+    "file": "apps/web/public/media/hero-desktop.webp",
+    "source": "media/34808312.webp",
+    "operation": "Centered responsive crop and WebP optimization; no generated content",
+    "dimensions": [
+      1440,
+      820
+    ],
+    "bytes": 137566,
+    "sha256": "ed3c5f08c3e7c5d3b0bd41b7a7d58b4b8aac11fbed7cfcc01397017f556c8dee"
+  },
+  {
+    "file": "apps/web/public/media/hero-mobile.webp",
+    "source": "media/34808312.webp",
+    "operation": "Centered responsive crop and WebP optimization; no generated content",
+    "dimensions": [
+      600,
+      1065
+    ],
+    "bytes": 62628,
+    "sha256": "35f1bd03f5a99fbc2fb30a40329c439baecb101e6d7290f4ae6ad7ef1b225e8d"
+  }
+]
